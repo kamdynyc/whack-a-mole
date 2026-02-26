@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whack-a-Problem: DPM Edition</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fixed scoreboard bottom right -->
+  <div class="scoreboard">
+    <div class="stat-card">
+      <div class="stat-label">Score</div>
+      <div class="stat-value green" id="score">0</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Time Left</div>
+      <div class="stat-value" id="timer">30</div>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <header>
+      <h1>Whack-a-Problem</h1>
+      <p class="subtitle">DPM Edition</p>
+    </header>
+
+    <button id="start-btn">Start Triaging</button>
+
+    <p class="instructions">
+      Problems pop up one at a time. <strong>Tap Space</strong> to <strong>own it</strong>.
+      <strong>Double-tap Space</strong> to <strong>kill it</strong>.
+      Lose 2 points if you get it wrong.
+      Thirty seconds. <span class="lfg">LFG!</span>
+    </p>
+
+    <div class="grid">
+      <div class="hole" id="hole-0"><div class="card"><span class="card-emoji"></span><span class="card-label"></span></div><div class="action-indicator"><img class="mallet-icon" src="mallet.svg" alt=""><img class="heart-icon" src="heart.svg" alt=""></div></div>
+      <div class="hole" id="hole-1"><div class="card"><span class="card-emoji"></span><span class="card-label"></span></div><div class="action-indicator"><img class="mallet-icon" src="mallet.svg" alt=""><img class="heart-icon" src="heart.svg" alt=""></div></div>
+      <div class="hole" id="hole-2"><div class="card"><span class="card-emoji"></span><span class="card-label"></span></div><div class="action-indicator"><img class="mallet-icon" src="mallet.svg" alt=""><img class="heart-icon" src="heart.svg" alt=""></div></div>
+      <div class="hole" id="hole-3"><div class="card"><span class="card-emoji"></span><span class="card-label"></span></div><div class="action-indicator"><img class="mallet-icon" src="mallet.svg" alt=""><img class="heart-icon" src="heart.svg" alt=""></div></div>
+      <div class="hole" id="hole-4"><div class="card"><span class="card-emoji"></span><span class="card-label"></span></div><div class="action-indicator"><img class="mallet-icon" src="mallet.svg" alt=""><img class="heart-icon" src="heart.svg" alt=""></div></div>
+      <div class="hole" id="hole-5"><div class="card"><span class="card-emoji"></span><span class="card-label"></span></div><div class="action-indicator"><img class="mallet-icon" src="mallet.svg" alt=""><img class="heart-icon" src="heart.svg" alt=""></div></div>
+      <div class="hole" id="hole-6"><div class="card"><span class="card-emoji"></span><span class="card-label"></span></div><div class="action-indicator"><img class="mallet-icon" src="mallet.svg" alt=""><img class="heart-icon" src="heart.svg" alt=""></div></div>
+      <div class="hole" id="hole-7"><div class="card"><span class="card-emoji"></span><span class="card-label"></span></div><div class="action-indicator"><img class="mallet-icon" src="mallet.svg" alt=""><img class="heart-icon" src="heart.svg" alt=""></div></div>
+      <div class="hole" id="hole-8"><div class="card"><span class="card-emoji"></span><span class="card-label"></span></div><div class="action-indicator"><img class="mallet-icon" src="mallet.svg" alt=""><img class="heart-icon" src="heart.svg" alt=""></div></div>
+    </div>
+
+  </div>
+
+  <script src="sounds.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

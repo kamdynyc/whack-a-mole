@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <!-- handle -->
+  <rect x="34" y="28" width="13" height="48" rx="6" fill="#A0522D" stroke="#3D1F00" stroke-width="3"/>
+  <!-- handle grip bands -->
+  <rect x="34" y="44" width="13" height="4" rx="2" fill="#6B3010"/>
+  <rect x="34" y="54" width="13" height="4" rx="2" fill="#6B3010"/>
+  <!-- mallet head shadow -->
+  <rect x="7" y="10" width="60" height="30" rx="12" fill="#00000033"/>
+  <!-- mallet head -->
+  <rect x="4" y="4" width="60" height="30" rx="12" fill="#F5C030" stroke="#3D1F00" stroke-width="3.5"/>
+  <!-- shine -->
+  <rect x="10" y="9" width="26" height="10" rx="5" fill="#FFE87A" opacity="0.55"/>
+  <!-- wood grain -->
+  <line x1="26" y1="5" x2="26" y2="33" stroke="#D4A020" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <line x1="46" y1="5" x2="46" y2="33" stroke="#D4A020" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+</svg>

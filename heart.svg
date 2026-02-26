@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <!-- drop shadow -->
+  <path d="M40 70C40 70 8 50 8 28a16 16 0 0 1 32-8 16 16 0 0 1 32 8c0 22-32 42-32 42z" fill="#00000033" transform="translate(3,4)"/>
+  <!-- heart -->
+  <path d="M40 70C40 70 8 50 8 28a16 16 0 0 1 32-8 16 16 0 0 1 32 8c0 22-32 42-32 42z" fill="#00e013" stroke="#005a10" stroke-width="3"/>
+  <!-- shine -->
+  <ellipse cx="28" cy="26" rx="7" ry="6" fill="#80ff90" opacity="0.45" transform="rotate(-25 28 26)"/>
+</svg>
